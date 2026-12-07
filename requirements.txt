@@ -4,7 +4,7 @@ pydantic==2.14.4
 pydantic-settings==2.16.3
 httpx==0.29.0
 starlette==1.10.0
-xrpl-py==5.2.0
+xrpl-py==5.2.1
 websockets==17.4
 
 # Tooling
