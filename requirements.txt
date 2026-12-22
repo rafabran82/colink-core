@@ -3,7 +3,7 @@ fastapi==0.168.3
 pydantic==2.14.4
 pydantic-settings==2.16.4
 httpx==0.29.0
-starlette==1.10.0
+starlette==1.11.1
 xrpl-py==5.2.2
 websockets==17.4
 
